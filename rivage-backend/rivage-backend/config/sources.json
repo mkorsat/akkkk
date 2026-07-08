@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "id": "cimiez-boulevard-maisons-cimiez",
+      "name": "Cimiez Boulevard — Maisons Cimiez",
+      "url": "https://cimiez-boulevard.fr/maison-a-vendre-nice-cimiez",
+      "website": "https://cimiez-boulevard.fr",
+      "format": "html",
+      "defaultQuartier": "Cimiez",
+      "defaultType": "Maison"
+    },
+    {
+      "id": "cimiez-boulevard-appartements-cimiez",
+      "name": "Cimiez Boulevard — Appartements Cimiez",
+      "url": "https://cimiez-boulevard.fr/appartement-a-vendre-nice-cimiez",
+      "website": "https://cimiez-boulevard.fr",
+      "format": "html",
+      "defaultQuartier": "Cimiez",
+      "defaultType": "Appartement"
+    },
+    {
+      "id": "cimiez-boulevard-gairaut",
+      "name": "Cimiez Boulevard — Gairaut",
+      "url": "https://cimiez-boulevard.fr/immobilier-cote-d-azur/nice-gairaut",
+      "website": "https://cimiez-boulevard.fr",
+      "format": "html",
+      "defaultQuartier": "Gairaut",
+      "defaultType": "Maison"
+    },
+    {
+      "id": "akorimmo-acheter-nice",
+      "name": "Akorimmo",
+      "url": "https://akorimmo.com/fr/acheter",
+      "website": "https://akorimmo.com/fr/",
+      "format": "html",
+      "itemLinkSelector": "a[href*=\"/fr/propriete/\"]",
+      "cityFilter": "Nice",
+      "maxPages": 5,
+      "paginationParam": "page",
+      "defaultQuartier": "Nice",
+      "defaultType": "Appartement"
+    },
+    {
+      "id": "maison06-nice",
+      "name": "Maison06 (groupe Akorimmo)",
+      "url": "https://www.maison06.com/fr/nos-biens",
+      "website": "https://www.maison06.com/fr/",
+      "format": "html",
+      "itemLinkSelector": "a[href*=\"/fr/nos-biens/\"]",
+      "cityFilter": "Nice",
+      "maxPages": 3,
+      "paginationStyle": "path",
+      "defaultQuartier": "Nice",
+      "defaultType": "Maison"
+    }
+  ]
+}

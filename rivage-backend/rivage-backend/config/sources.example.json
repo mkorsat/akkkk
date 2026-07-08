@@ -1,0 +1,50 @@
+{
+  "sources": [
+    {
+      "id": "exemple-agence",
+      "name": "Nom de l'agence tel qu'affiché sur Rivage",
+      "url": "https://www.site-de-lagence.fr/flux/annonces.xml",
+      "website": "https://www.site-de-lagence.fr/",
+      "format": "lff-xml",
+
+      "itemPath": "annonces.annonce",
+
+      "fieldMap": {
+        "ref": "reference",
+        "titre": "titre",
+        "quartier": "quartier",
+        "type": "type_bien",
+        "prix": "prix",
+        "surface": "surface_habitable",
+        "pieces": "nb_pieces"
+      },
+
+      "auth": {
+        "type": "none"
+      }
+    },
+
+    {
+      "id": "exemple-agence-json",
+      "name": "Agence avec un flux JSON / API",
+      "url": "https://api.editeur-logiciel.fr/v1/annonces?agence=123",
+      "website": "https://www.site-de-lagence-2.fr/",
+      "format": "json",
+      "itemPath": "data.annonces",
+      "fieldMap": {
+        "ref": "id",
+        "titre": "title",
+        "quartier": "neighbourhood",
+        "type": "propertyType",
+        "prix": "price",
+        "surface": "livingArea",
+        "pieces": "roomCount"
+      },
+      "auth": {
+        "type": "apiKey",
+        "header": "X-Api-Key",
+        "key": "VOTRE_CLE_API_FOURNIE_PAR_LEDITEUR"
+      }
+    }
+  ]
+}
